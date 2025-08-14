@@ -1,0 +1,65 @@
+{
+  "shape": [
+    517,
+    13
+  ],
+  "columns": [
+    "X",
+    "Y",
+    "month",
+    "day",
+    "FFMC",
+    "DMC",
+    "DC",
+    "ISI",
+    "temp",
+    "RH",
+    "wind",
+    "rain",
+    "area"
+  ],
+  "dtypes": {
+    "X": "int64",
+    "Y": "int64",
+    "month": "object",
+    "day": "object",
+    "FFMC": "float64",
+    "DMC": "float64",
+    "DC": "float64",
+    "ISI": "float64",
+    "temp": "float64",
+    "RH": "int64",
+    "wind": "float64",
+    "rain": "float64",
+    "area": "float64"
+  },
+  "missing": {
+    "X": 0,
+    "Y": 0,
+    "month": 0,
+    "day": 0,
+    "FFMC": 0,
+    "DMC": 0,
+    "DC": 0,
+    "ISI": 0,
+    "temp": 0,
+    "RH": 0,
+    "wind": 0,
+    "rain": 0,
+    "area": 0
+  },
+  "skewness": {
+    "X": 0.036245821612869086,
+    "Y": 0.41729624593033865,
+    "FFMC": -6.575605977178827,
+    "DMC": 0.5474977944865833,
+    "DC": -1.1004451245649134,
+    "ISI": 2.536325266415688,
+    "temp": -0.331172237347285,
+    "RH": 0.8629040078552522,
+    "wind": 0.5710011270000588,
+    "rain": 19.816343982813166,
+    "area": 12.846933533934871
+  },
+  "area_positive_rate": 0.5222437137330754
+}
